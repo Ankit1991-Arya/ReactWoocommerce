@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body {
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.productList tr th {
+    color: green;
+}
+.productList {
+  width: 778px;
+  margin: 0 auto;
+}
+
+.productList img {
+  height: 121px;
+}
+
+.productDetailLeft img {
+  width: 100%;
+}
+
+.productDetailLeft {
+  width: 20%;
+}
+
+.productDetailRght{
+  width: 80%;
+}
+
+.productDetail {
+  display: flex;
+  gap: 32px;
+  width: 768px;
+  margin: 0 auto;
+  border: 2px solid green;
+  padding: 32px;
+  border-radius: 32px;
+}
+
+.productDetailRght p {
+  margin-top: 4px;
+}
+
+.regForm label {
+  width: 122px;
+  display: inline-block;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.regForm {
+  width: 767px;
+  margin: 0 auto;
+  border: 2px solid green;
+  border-radius: 32px;
+  padding: 32px;
+}
